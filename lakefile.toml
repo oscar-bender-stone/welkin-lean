@@ -1,0 +1,13 @@
+# SPDX-FileCopyrightText: 2025 Oscar Bender-Stone <oscar-bender-stone@protonmail.com>
+# SPDX-License-Identifier: MIT
+
+name = "welkin"
+version = "0.1.0"
+defaultTargets = ["welkin"]
+
+[[lean_lib]]
+name = "Welkin"
+
+[[lean_exe]]
+name = "welkin"
+root = "Main"

@@ -1,0 +1,11 @@
+// SPDX-FileCopyrightText: 2025 Oscar Bender-Stone <oscar-bender-stone@protonmail.com>
+// SPDX-License-Identifier: CC0-1.0
+
+= Welkin in Lean =
+
+Provides high level
+proofs for the Welkin Standard,
+written in Lean4.
+
+== Credits ==
+* https://github.com/slasser/vermillion[vermillion]: adapted from Coq into Lean under the BSD-3-Clause license.
